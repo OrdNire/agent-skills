@@ -1,0 +1,12 @@
+{
+  "evolution_goal": "模型在自定义数据集上稳定训练到收敛",
+  "evaluation_file": "./evaluation.md",
+  "code_files": [
+    "./src/model.py",
+    "./src/train.py",
+    "./config.yaml"
+  ],
+  "execution_command": "python train.py",
+  "current_round": 0,
+  "evolution_history": []
+}
